@@ -4397,6 +4397,23 @@
         out += '<span class="pjst warn">' + pjEsc(chk.replace(/^🔴\s*/, '⚠ ')) + '</span>';
       }
     }
+    /* 💰 2026-11-18 대표 확정 — 「완료」 = 촬영 + 입금까지 끝. 촬영이 끝났는데 입금이 안 끝났으면 딱지.
+       🔴 서버가 «관리 이상»에게만 p.pay 를 싣는다 — 팀원 화면엔 애초에 안 온다(ProjPay.js).
+       🔴 누르면 회계장부 «원장» 그 줄이 열린다(대표: "디테일을 볼수 있게 해줘야돼. 링크로 넘어가던"). */
+    var py = p && p.pay;
+    if(py && py.st && py.st !== '완료'){
+      var t2 = new Date(); t2.setHours(0,0,0,0);
+      var ended = !d0 || t2 > d1;
+      if(ended){
+        var txt = py.st === '없음' ? '💰 매출 미등록' :
+                  py.st === '일부' ? '💰 일부만 입금' :
+                  '💰 입금 대기' + (py.vat ? ' · ' + Number(py.vat).toLocaleString() + '원' : '');
+        out += py.url
+          ? '<span class="pjst warn" style="cursor:pointer;text-decoration:underline" title="누르면 회계장부 원장의 이 프로젝트 줄이 열립니다" ' +
+            'onclick="event.preventDefault();event.stopPropagation();window.open(\'' + pjEsc(py.url) + '\',\'_blank\');">' + txt + ' ↗</span>'
+          : '<span class="pjst warn" title="회계장부 원장에 이 프로젝트의 매출 줄이 없습니다">' + txt + '</span>';
+      }
+    }
     return out;
   }
   /* 🔴 [엎어진 건인가] 「캔슬/드롭」은 «끝난 것»과 완전히 다르다 — 촬영을 아예 안 했다.
@@ -4451,8 +4468,24 @@
     }
     sel.disabled = true;
     if(msg){ msg.hidden = false; msg.className = 'pjstmsg'; msg.textContent = '⏳ 바꾸는 중…'; }
-    pjAdmin('status', name, '&st=' + encodeURIComponent(next), function(d){
+    pjAdmin('status', name, '&st=' + encodeURIComponent(next), function onSt(d){
       sel.disabled = false;
+      /* 💰 2026-11-18 대표 확정 — 입금이 안 끝났으면 서버가 «경고»로 돌려준다(막지는 않는다).
+         무엇이 안 들어왔는지 보여주고, 그래도 하시면 force=1 로 다시 보낸다.
+         취소하시면 회계장부 원장의 그 줄을 열 수 있게 한다(대표: 디테일을 볼 수 있게). */
+      if(d && d.needPay){
+        if(confirm('「' + name + '」 입금이 아직 안 끝났습니다.\n\n' + (d.payText || '') +
+                   '\n\n그래도 «완료»로 바꾸시겠어요?\n(취소를 누르시면 회계장부에서 이 줄을 열어 볼 수 있습니다)')){
+          sel.disabled = true;
+          if(msg){ msg.hidden = false; msg.className = 'pjstmsg'; msg.textContent = '⏳ 바꾸는 중…'; }
+          pjAdmin('status', name, '&st=' + encodeURIComponent(next) + '&force=1', onSt);
+          return;
+        }
+        sel.value = prev;
+        if(msg){ msg.className = 'pjstmsg bad'; msg.textContent = '⚠ 입금이 안 끝나 그대로 두었습니다'; }
+        if(d.payUrl && confirm('회계장부 원장에서 이 프로젝트 줄을 열까요?')) window.open(d.payUrl, '_blank');
+        return;
+      }
       if(!d || !d.ok){
         sel.value = prev;
         if(msg){ msg.className = 'pjstmsg bad'; msg.textContent = '⚠ ' + pjEsc((d && d.error) || '실패 — 다시 시도해 주세요'); }
