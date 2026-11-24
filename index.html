@@ -6205,7 +6205,7 @@
             var id = have[nm.toLowerCase()];
             if(!id) return pjEsc(nm);
             return pjEsc(nm) + '<a class="nlk" target="_blank" rel="noopener" href="'
-                 + 'https://app.notion.com/' + String(id).replace(/-/g,'') + '" title="'
+                 + 'https://app.notion.com/p/' + String(id).replace(/-/g,'') + '" title="'
                  + pjEsc(nm) + ' — 노션에서 열기 (함께한 작업들이 보입니다)">🔗</a>';
           };
           var html = names.map(_lk).join(', ');
