@@ -4,124 +4,179 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PandA — Service Guide</title>
-<meta name="description" content="Seoul-based technical support for photo and video shoots. Crew, equipment and on-set operation for advertising, fashion and beauty. 176 projects since 2017. English-speaking team.">
-<meta property="og:title" content="PandA — Photo &amp; video technical support, Seoul">
-<meta property="og:description" content="Crew, equipment and on-set operation for international shoots in Seoul. 176 projects since 2017.">
-<meta property="og:type" content="website">
+<meta name="description" content="PandA — photo & video technical support in Seoul. Lighting, capture, grip, vehicles and crew. 176 projects since 2017.">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#0d0d0f; --bg2:#141417; --line:#26262b;
-  --tx:#ececef; --sub:#9a9aa4; --dim:#6a6a74;
-  --ac:#e8c37a; --max:1080px;
+  --ink:#0b0b0c; --ink2:#151517; --line-d:#26262a;
+  --paper:#ffffff; --paper2:#f3f3f1; --line:#e3e3e0;
+  --tx:#111113; --sub:#55555c; --dim:#8b8b93;
+  --amber:#f2a541; --max:1160px;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"Archivo","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",Arial,sans-serif;
 }
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
-body{background:var(--bg);color:var(--tx);
-  font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Pretendard","Apple SD Gothic Neo",Arial,sans-serif;
-  font-size:16px;line-height:1.75;letter-spacing:-.005em;overflow-x:hidden}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--paper)}
+body{font-family:var(--sans);color:var(--tx);background:var(--paper);font-size:16px;line-height:1.65;overflow-x:hidden}
 html[lang=en] .ko, html[lang=ko] .en{display:none !important}
 html[lang=ko] body{word-break:keep-all}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-section{padding:76px 0;border-top:1px solid var(--line)}
-h2{font-size:12px;letter-spacing:.2em;color:var(--ac);font-weight:600;margin-bottom:26px;text-transform:uppercase}
-h3{font-size:27px;line-height:1.38;font-weight:650;margin-bottom:20px;letter-spacing:-.022em}
-p{color:var(--sub)}
-b,strong{color:var(--tx);font-weight:640}
 a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
 
-nav{position:sticky;top:0;z-index:50;background:rgba(13,13,15,.88);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
-.nv{max-width:var(--max);margin:0 auto;padding:0 24px;height:58px;display:flex;align-items:center;gap:22px}
-.logo{font-weight:750;letter-spacing:.1em;font-size:16px;white-space:nowrap}
-.logo span{color:var(--ac)}
-.nv ul{list-style:none;display:flex;gap:20px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.nv ul::-webkit-scrollbar{display:none}
-.nv a{text-decoration:none;color:var(--sub);font-size:13.5px;white-space:nowrap;transition:color .15s}
-.nv a:hover{color:var(--tx)}
-.nv .cta{color:var(--ac);font-weight:600}
-.lang{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden;flex:none}
-.lang button{background:none;border:0;color:var(--dim);font:inherit;font-size:12px;padding:5px 10px;cursor:pointer}
-html[lang=en] .lang .l-en, html[lang=ko] .lang .l-ko{background:var(--bg2);color:var(--ac)}
+/* nav — TSF style mono caps */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-d);color:#fff}
+.nv{max-width:var(--max);margin:0 auto;padding:0 28px;height:60px;display:flex;align-items:center;gap:26px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo span{color:var(--amber)}
+.nv ul{list-style:none;display:flex;gap:24px;margin-left:auto}
+.nv ul a{text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#a9a9b1;transition:color .15s}
+.nv ul a:hover{color:#fff}
+.lang{display:flex;border:1px solid #3a3a40;border-radius:100px;overflow:hidden;flex:none}
+.lang button{background:none;border:0;color:#8b8b93;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:6px 12px;cursor:pointer}
+html[lang=en] .lang .l-en, html[lang=ko] .lang .l-ko{background:#fff;color:#000}
 
-.hero{padding:60px 0 52px;border-top:0}
-.eyebrow{font-size:11.5px;letter-spacing:.24em;color:var(--dim);margin-bottom:22px}
-.hero h1{font-size:clamp(26px,3.6vw,38px);line-height:1.2;font-weight:700;letter-spacing:-.035em;margin-bottom:24px;max-width:24ch}
-html[lang=ko] .hero h1{max-width:17ch;letter-spacing:-.04em}
-.hero h1 em{font-style:normal;color:var(--ac)}
-.hero .sub{font-size:clamp(15px,1.9vw,18px);max-width:640px;margin-bottom:12px}
-.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.stat{border:1px solid var(--line);border-radius:10px;padding:13px 18px;background:var(--bg2)}
-.stat b{display:block;font-size:20px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.stat b i{font-style:normal;font-size:13px;color:var(--dim);font-weight:500}
-.stat span{font-size:12.5px;color:var(--dim)}
+/* hero — Aputure dark + amber light, TSF bold caps */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:780px;height:780px;
+  background:radial-gradient(closest-side,rgba(242,165,65,.42),rgba(242,165,65,.12) 45%,transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:-200px;bottom:-320px;width:620px;height:620px;
+  background:radial-gradient(closest-side,rgba(120,150,255,.14),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;padding-top:88px;padding-bottom:72px}
+.hero .mono{color:#a9a9b1}
+.hero h1{font-size:clamp(34px,6.4vw,78px);line-height:.98;font-weight:800;letter-spacing:-.035em;text-transform:uppercase;margin:22px 0 26px;max-width:14ch}
+html[lang=ko] .hero h1{text-transform:none;letter-spacing:-.04em;line-height:1.12;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{font-size:clamp(16px,1.7vw,19px);font-weight:300;color:#cfcfd5;max-width:600px}
+.hero p.lead b{font-weight:600;color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin-top:48px;border-top:1px solid var(--line-d)}
+.fact{flex:1 1 180px;padding:20px 24px 0 0}
+.fact b{color:#fff;display:block;font-size:30px;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.fact span{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8b8b93}
 
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--bg2)}
-.card .n{font-size:11.5px;color:var(--ac);letter-spacing:.16em;margin-bottom:10px}
-.card h4{font-size:18px;margin-bottom:8px;letter-spacing:-.02em;line-height:1.35}
-.card p{font-size:14.5px;line-height:1.72}
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:34px}
+.sh h2{font-size:clamp(28px,3.6vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.sh .mono{color:var(--dim);white-space:nowrap}
+p{color:var(--sub)}
+b{color:var(--tx);font-weight:600}
 
-.svc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
-.svc li{padding:15px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--sub)}
-.svc li b{display:block;color:var(--tx);margin-bottom:2px;font-size:15.5px}
-.types{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
-.types span{border:1px solid var(--line);border-radius:100px;padding:6px 15px;font-size:13.5px;color:var(--sub)}
-.psub{font-size:12px;letter-spacing:.14em;color:var(--dim);margin:32px 0 10px;text-transform:uppercase}
-.gear{font-size:14px;color:var(--sub);line-height:1.9}
-.gear b{font-weight:600;letter-spacing:.04em}
+/* intro — ARRI "We are" */
+.intro{text-align:center;max-width:760px;margin:0 auto}
+.intro h2{font-size:clamp(30px,4vw,50px);font-weight:700;letter-spacing:-.035em;margin-bottom:18px}
+.intro p{font-size:18px;line-height:1.7}
 
-.wall{font-size:16px;font-weight:600;line-height:2;color:var(--tx);max-width:900px}
-.wall i{font-style:normal;color:#44444c;margin:0 8px}
-.wall .more{font-weight:400;font-style:italic;color:var(--dim)}
-.proj{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-top:6px}
-.proj li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.proj li span{color:var(--tx);font-weight:600}
-.proj li em{font-style:normal;color:var(--dim);font-size:13.5px;text-align:right}
+/* equipment — ARRI categories, dark tiles */
+.dark{background:var(--ink);color:#fff;border-top:0}
+.dark .sh .mono{color:#8b8b93}
+.dark p{color:#b4b4bb}
+.eq{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-d);border:1px solid var(--line-d)}
+.tile{position:relative;background:var(--ink2);padding:26px 24px 28px;min-height:250px;overflow:hidden}
+.tile::before{content:"";position:absolute;right:-90px;top:-90px;width:220px;height:220px;
+  background:radial-gradient(closest-side,rgba(242,165,65,.20),transparent 70%)}
+.tile .mono{color:var(--amber);position:relative}
+.tile h3{font-size:23px;font-weight:600;letter-spacing:-.02em;margin:46px 0 12px;position:relative}
+.tile .br{position:relative;font-size:14px;line-height:1.9;color:#cfcfd5}
+.eq-note{margin-top:20px;font-size:14.5px}
 
-.steps{list-style:none;counter-reset:s}
-.steps li{counter-increment:s;position:relative;padding:13px 0 13px 50px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--sub)}
-.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:14px;font-size:11.5px;color:var(--ac);letter-spacing:.1em}
-.steps li b{color:var(--tx);font-size:15.5px;margin-right:8px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+/* crew */
+.crew{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.role{border:1px solid var(--line);padding:20px 18px 22px;border-radius:2px}
+.role .mono{color:var(--dim);font-size:10.5px}
+.role h4{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-top:26px;line-height:1.3}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:40px;border-top:1px solid var(--line)}
+.more div{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}
+.more div b{display:block;font-size:15px;margin-bottom:3px}
 
-.tw{overflow-x:auto;margin:0 -24px;padding:0 24px}
-table{border-collapse:collapse;width:100%;min-width:300px;font-size:14.5px}
-th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:11.5px;letter-spacing:.12em;color:var(--dim);font-weight:600;white-space:nowrap;text-transform:uppercase}
+/* credits — TSF filmographie */
+.wall{font-size:clamp(19px,2.2vw,26px);font-weight:600;letter-spacing:-.02em;line-height:1.55;max-width:1000px}
+.wall i{font-style:normal;color:#c9c9cd;margin:0 .35em;font-weight:300}
+.wall .bn{white-space:nowrap}
+.wall .mr{font-weight:300;font-style:italic;color:var(--dim)}
+.proj{list-style:none;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 28px;margin-top:40px;border-top:1px solid var(--tx)}
+.proj li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.proj li span{font-weight:600}
+.proj li em{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--dim);text-align:right}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:15px 22px;border:1px solid var(--tx);transition:background .15s,color .15s}
+.btn:hover{background:var(--tx);color:#fff}
+.btn.solid{background:var(--tx);color:#fff}
+.btn.solid:hover{background:#333}
+.btn.amber{background:var(--amber);border-color:var(--amber);color:#111}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.small{font-size:13.5px;color:var(--dim);margin-top:16px}
+
+/* process */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;counter-reset:s}
+.steps li{counter-increment:s;padding:18px 0 20px;border-top:1px solid var(--tx);font-size:14px;color:var(--sub)}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--mono);font-size:11px;color:var(--dim);margin-bottom:10px}
+.steps li b{display:block;font-size:16px;margin-bottom:2px}
+
+/* quote */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.send{font-size:17px;line-height:1.75;color:var(--tx);max-width:900px;margin-bottom:40px}
+.kv{list-style:none}
+.kv li{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--sub)}
+.kv li b{flex:0 0 150px;font-size:14.5px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:400}
 td{color:var(--sub)} td:first-child{color:var(--tx)}
-.note{font-size:14px;color:var(--dim);margin-top:14px;line-height:1.78}
-.pull{border-left:2px solid var(--ac);padding:15px 20px;margin:22px 0;background:var(--bg2);border-radius:0 10px 10px 0;font-size:15px;color:var(--tx);line-height:1.7}
+td:last-child,th:last-child{text-align:right}
+.callout{margin-top:40px;background:var(--paper2);padding:22px 26px;font-size:15.5px;color:var(--tx);border-left:3px solid var(--amber)}
 
+/* faq */
 details{border-bottom:1px solid var(--line)}
-summary{padding:17px 34px 17px 0;cursor:pointer;list-style:none;position:relative;font-size:15.5px;color:var(--tx)}
+summary{padding:20px 40px 20px 0;cursor:pointer;list-style:none;position:relative;font-size:17px;font-weight:500}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:15px;color:var(--ac);font-size:19px;transition:transform .18s}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:22px;font-weight:300;transition:transform .18s}
 details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 18px;font-size:14.5px;max-width:760px}
+details p{padding:0 0 22px;font-size:15px;max-width:780px}
 
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
-.btn{display:inline-block;text-decoration:none;border-radius:9px;padding:13px 24px;font-size:15px;font-weight:600;transition:opacity .15s}
-.btn:hover{opacity:.85}
-.btn.p{background:var(--ac);color:#17130a}
-.btn.s{border:1px solid var(--line);color:var(--tx);background:var(--bg2)}
-footer{border-top:1px solid var(--line);padding:34px 0 56px;font-size:13px;color:var(--dim)}
+/* contact */
+.contact h2{font-size:clamp(34px,5.4vw,66px);font-weight:800;letter-spacing:-.035em;line-height:1;text-transform:uppercase;max-width:14ch}
+html[lang=ko] .contact h2{text-transform:none}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px;border-top:1px solid var(--line-d);padding-top:22px}
+.cgrid .mono{color:#8b8b93;display:block;margin-bottom:6px;font-size:10.5px}
+.cgrid div{font-size:15.5px;color:#fff} .tile h3,.dark h2{color:#fff}
+footer{background:var(--ink);color:#6d6d75;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:26px 0 40px;border-top:1px solid var(--line-d)}
 
-@media (max-width:820px){
-  section{padding:56px 0}
-  .hero{padding:60px 0 56px}
-  .cards,.svc,.proj,.two{grid-template-columns:1fr}
-  h3{font-size:22px}
-  .nv{gap:12px;padding:0 16px} .wrap{padding:0 16px}
-  .nv ul{gap:14px}
-  .tw{margin:0 -16px;padding:0 16px}
+@media (max-width:980px){
+  .eq{grid-template-columns:1fr 1fr}
+  .crew{grid-template-columns:repeat(3,1fr)}
+  .more,.steps{grid-template-columns:1fr 1fr}
+  .proj{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1fr 1fr}
 }
-@media (max-width:520px){
-  .nv ul{display:none}
-  .lang{margin-left:auto}
-  .stat{padding:11px 14px;flex:1 1 44%}
-  .wall{font-size:15px}
+@media (max-width:640px){
+  .wrap,.nv{padding:0 16px}
+  .nv ul{display:none} .lang{margin-left:auto}
+  section{padding:60px 0}
+  .hero .wrap{padding-top:56px;padding-bottom:48px}
+  .eq,.crew,.more,.proj,.two,.steps{grid-template-columns:1fr}
+  .tile{min-height:0} .tile h3{margin-top:22px}
+  .sh{flex-direction:column;gap:6px}
+  .kv li b{flex-basis:120px}
+  .cgrid{grid-template-columns:1fr}
+  .fact{flex:1 1 44%;padding-right:12px} .fact b{font-size:24px}
 }
-.bn{white-space:nowrap;font-weight:inherit;color:inherit}
+
+/* ═══ Archivo wide caps (TSF) ═══ */
+.wide,.hero h1,.sh h2,.intro h2,.tile h3,.contact h2,.logo{font-family:"Archivo","Pretendard",sans-serif;font-stretch:112%;font-weight:700;text-transform:uppercase;letter-spacing:-.005em}
+.hero h1{font-size:clamp(30px,5vw,62px);line-height:1.02;max-width:none}
+.sh h2{font-size:clamp(24px,3vw,38px);line-height:1.05}
+.tile h3{font-size:18px;line-height:1.2}
+.contact h2{font-size:clamp(30px,4.6vw,56px);line-height:1.02;max-width:none}
+.logo{text-transform:none;font-size:18px}
+.wall{font-stretch:100%;font-weight:600;letter-spacing:-.01em}
+.fact b{font-stretch:112%;font-weight:600;letter-spacing:-.01em}
+.role h4,.steps li b,.more div b,.kv li b{font-weight:600}
+html[lang=ko] .hero h1, html[lang=ko] .sh h2, html[lang=ko] .tile h3, html[lang=ko] .contact h2{font-family:"Pretendard",sans-serif;font-stretch:100%;font-weight:800;letter-spacing:-.04em;line-height:1.15}
+html[lang=ko] body{font-family:"Pretendard","Archivo",sans-serif}
 </style>
 </head>
 <body>
@@ -130,70 +185,85 @@ footer{border-top:1px solid var(--line);padding:34px 0 56px;font-size:13px;color
   <div class="nv">
     <div class="logo">Pand<span>A</span></div>
     <ul>
-      <li><a href="#services"><span class="en">Services</span><span class="ko">서비스</span></a></li>
-      <li><a href="#work"><span class="en">Work</span><span class="ko">작업 이력</span></a></li>
+      <li><a href="#equipment"><span class="en">Equipment</span><span class="ko">장비</span></a></li>
+      <li><a href="#crew"><span class="en">Crew</span><span class="ko">팀</span></a></li>
+      <li><a href="#credits"><span class="en">Credits</span><span class="ko">작업 이력</span></a></li>
       <li><a href="#process"><span class="en">Process</span><span class="ko">진행</span></a></li>
       <li><a href="#quote"><span class="en">Quote</span><span class="ko">견적</span></a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="cta"><span class="en">Contact</span><span class="ko">문의</span></a></li>
+      <li><a href="#contact"><span class="en">Contact</span><span class="ko">문의</span></a></li>
     </ul>
     <div class="lang" role="group" aria-label="Language">
       <button class="l-en" type="button" onclick="setLang('en')">EN</button>
-      <button class="l-ko" type="button" onclick="setLang('ko')">한국어</button>
+      <button class="l-ko" type="button" onclick="setLang('ko')">KR</button>
     </div>
   </div>
 </nav>
 
-<!-- ══════════ HERO ══════════ -->
-<header class="hero" id="about">
+<!-- HERO -->
+<header class="hero">
   <div class="wrap">
-    <p class="eyebrow">PANDA · SERVICE GUIDE · PHOTO &amp; VIDEO TECHNICAL SUPPORT</p>
-    <h1 class="en">One team for your <em>crew, equipment and set</em> in Seoul.</h1>
-    <h1 class="ko">서울 촬영의 <em>인력 · 장비 · 현장</em>을 한 팀이 맡습니다.</h1>
-    <p class="sub en">We are the <b>PA (Professionals Assistant) team</b>, supporting advertising, fashion, beauty and brand shoots —
-      from equipment setup to on-set operation and return.</p>
-    <p class="sub ko">광고 · 패션 · 뷰티 · 브랜드 촬영 현장을 지원하는 <b>PA(Professionals Assistant) 팀</b>입니다.
-      장비 세팅부터 현장 운영, 반납까지 한 팀이 맡습니다.</p>
-    <p class="sub en">We work with international crews all the time — <b>our team runs in English.</b></p>
-    <p class="sub ko"><b>해외 촬영팀과의 협업 경험이 많습니다</b> — 영어로 소통합니다.</p>
+    <p class="mono">Seoul · Photo &amp; Video Technical Support</p>
+    <h1 class="en">Lighting, capture <em>&amp; crew</em> for your shoot in Seoul.</h1>
+    <h1 class="ko">서울 촬영의 <em>조명 · 장비 · 크루</em>를 한 팀이.</h1>
+    <p class="lead en">We are the <b>PA (Professionals Assistant) team</b> — equipment, technicians and on-set operation for advertising, fashion, beauty and brand shoots. <b>Our team runs in English.</b></p>
+    <p class="lead ko">광고 · 패션 · 뷰티 · 브랜드 촬영 현장을 지원하는 <b>PA(Professionals Assistant) 팀</b>입니다. 장비 세팅부터 현장 운영, 반납까지 한 팀이 맡고, <b>해외팀과 영어로 소통합니다.</b></p>
+    <div class="facts">
+      <div class="fact"><b>176</b><span class="en">Projects since 2017</span><span class="ko">2017년부터 작업</span></div>
+      <div class="fact"><b>830</b><span class="en">Units in-house</span><span class="ko">자체 보유 장비</span></div>
+      <div class="fact"><b>1–2 days</b><span class="en">Preliminary quote</span><span class="ko">가견적 회신</span></div>
+      <div class="fact"><b>EN · KR</b><span class="en">Working languages</span><span class="ko">소통 언어</span></div>
+    </div>
   </div>
 </header>
 
-<!-- ══════════ SERVICES ══════════ -->
-<section id="services" style="border-top:1px solid var(--line)">
+<!-- EQUIPMENT -->
+<section id="equipment" class="dark">
   <div class="wrap">
-    <h2><span class="en">Services</span><span class="ko">서비스</span></h2>
-    <h3 class="en">What we provide</h3><h3 class="ko">제공 서비스</h3>
-    <ul class="svc">
-      <li><b class="en">On-set support</b><b class="ko">현장 지원</b><span class="en">Set preparation, equipment operation, overall on-set management</span><span class="ko">촬영 현장 세팅 · 장비 운용 · 현장 운영 전반</span></li>
-      <li><b class="en">Crew</b><b class="ko">팀 구성</b><span class="en">Lighting Technician · Digital Technician · 1st · 2nd · 3rd Assistant (photo · gaffer)</span><span class="ko">라이팅 테크니션 · 디지털 테크니션 · 퍼스트 · 세컨드 · 써드 (포토 · 개퍼)</span></li>
-      <li><b class="en">Equipment sourcing</b><b class="ko">장비 렌탈 소싱</b><span class="en">Lighting, camera accessories, cables — in-house stock plus rental houses</span><span class="ko">조명 · 카메라 액세서리 · 케이블 — 자체 보유 + 렌탈 하우스</span></li>
-      <li><b class="en">Live monitoring</b><b class="ko">현장 라이브 모니터링</b><span class="en">Professional-grade monitor + iPad, tethered shooting, cue-take</span><span class="ko">전문가급 모니터 + 아이패드 · 테더링 · 큐테이크</span></li>
-      <li><b class="en">Vehicles</b><b class="ko">차량 지원</b><span class="en">3.5-ton truck · 1-ton truck · Hyundai Solati · Starex wagon · Kia PV5</span><span class="ko">3.5톤 · 1톤 · 솔라티 · 스타렉스 웨건 · PV5</span></li>
-      <li><b class="en">Location support</b><b class="ko">로케이션 사전 지원</b><span class="en">Scouting, power capacity and layout check (additional fee)</span><span class="ko">사전 답사 · 전기용량 · 공간 구조 확인 (별도 비용)</span></li>
-      <li><b class="en">Pre-production meeting</b><b class="ko">프리 프로덕션 미팅</b><span class="en">Confirming requirements, equipment and crew plan</span><span class="ko">요청사항 확인 · 장비 · 인원 플랜 조율</span></li>
-      <li><b class="en">Behind-the-scenes</b><b class="ko">비하인드 씬(BTS) 촬영</b><span class="en">On-set sketches and making-of (book 2 weeks ahead)</span><span class="ko">현장 스케치 · 메이킹 (최소 2주 전 예약)</span></li>
-    </ul>
+    <div class="sh"><h2 class="en">Equipment</h2><h2 class="ko">보유 장비</h2><span class="mono">637 items · 830 units</span></div>
+    <div class="eq">
+      <div class="tile"><span class="mono">01 · Lighting</span>
+        <h3 class="en">Lighting</h3><h3 class="ko">조명</h3>
+        <div class="br">Profoto<br>broncolor<br><span class="en">Stands, modifiers, flags</span><span class="ko">스탠드 · 모디파이어 · 플래그</span></div></div>
+      <div class="tile"><span class="mono">02 · Capture</span>
+        <h3 class="en">Capture &amp; Digital</h3><h3 class="ko">캡처 · 디지털</h3>
+        <div class="br">Phase One · Canon · Sony · Fujifilm<br>Capture One · Eizo · Apple<br>Tether Tools · X-Rite · Sekonic</div></div>
+      <div class="tile"><span class="mono">03 · Grip</span>
+        <h3 class="en">Grip &amp; Support</h3><h3 class="ko">그립 · 서포트</h3>
+        <div class="br">Manfrotto · Gitzo · Kupo<br>SmallRig · Tilta · 9.Solutions<br>Teradek · Hollyland</div></div>
+      <div class="tile"><span class="mono">04 · Logistics</span>
+        <h3 class="en">Vehicles</h3><h3 class="ko">차량</h3>
+        <div class="br"><span class="en">3.5-ton truck · 1-ton truck<br>Hyundai Solati · Starex wagon<br>Kia PV5</span><span class="ko">3.5톤 · 1톤 트럭<br>솔라티 · 스타렉스 웨건<br>PV5</span></div></div>
+    </div>
+    <p class="eq-note en">In-house stock plus a rental partner network. <b style="color:#fff">Send a list built to your home-market spec — we rebuild it with what is available in Korea.</b></p>
+    <p class="eq-note ko">자체 보유 장비에 렌탈 파트너 네트워크까지. <b style="color:#fff">해외 기준 장비 리스트를 주시면 한국에서 구할 수 있는 구성으로 다시 짜 드립니다.</b></p>
+  </div>
+</section>
 
-    <p class="psub"><span class="en">Shoots we take on</span><span class="ko">주요 촬영 유형</span></p>
-    <div class="types">
-      <span class="en">Advertising — print &amp; digital</span><span class="ko">광고 (지면 · 온라인)</span>
-      <span class="en">Fashion · beauty · product</span><span class="ko">패션 · 뷰티 · 제품 화보</span>
-      <span class="en">Brand campaigns</span><span class="ko">브랜드 캠페인</span>
-      <span class="en">Film shoots</span><span class="ko">필름 촬영</span>
-      <span class="en">Overseas teams on location in Korea</span><span class="ko">해외팀 국내 로케이션</span>
+<!-- CREW -->
+<section id="crew">
+  <div class="wrap">
+    <div class="sh"><h2 class="en">Crew</h2><h2 class="ko">팀 구성</h2><span class="mono en">Sized to the job</span><span class="mono ko">규모에 맞춰</span></div>
+    <div class="crew">
+      <div class="role"><span class="mono">Light</span><h4>Lighting Technician</h4></div>
+      <div class="role"><span class="mono">Digital</span><h4>Digital Technician</h4></div>
+      <div class="role"><span class="mono">Photo · Gaffer</span><h4>1st Assistant</h4></div>
+      <div class="role"><span class="mono">Photo · Gaffer</span><h4>2nd Assistant</h4></div>
+      <div class="role"><span class="mono">Photo · Gaffer</span><h4>3rd Assistant</h4></div>
+    </div>
+    <div class="more">
+      <div><b class="en">Live monitoring</b><b class="ko">라이브 모니터링</b><span class="en">Pro monitor + iPad, tethering, cue-take</span><span class="ko">전문가급 모니터 + 아이패드 · 테더링 · 큐테이크</span></div>
+      <div><b class="en">Location support</b><b class="ko">로케이션 지원</b><span class="en">Scouting, power and layout check</span><span class="ko">사전 답사 · 전기용량 · 공간 확인</span></div>
+      <div><b class="en">Pre-production</b><b class="ko">프리 프로덕션</b><span class="en">Requirements, gear and crew plan</span><span class="ko">요청사항 · 장비 · 인원 조율</span></div>
+      <div><b class="en">Behind-the-scenes</b><b class="ko">비하인드 씬</b><span class="en">Sketches and making-of (2 weeks ahead)</span><span class="ko">현장 스케치 · 메이킹 (2주 전 예약)</span></div>
     </div>
   </div>
 </section>
 
-<!-- ══════════ WORK ══════════ -->
-<section id="work">
+<!-- CREDITS -->
+<section id="credits">
   <div class="wrap">
-    <h2><span class="en">Work</span><span class="ko">작업 이력</span></h2>
-    <h3 class="en">Brands we work with</h3><h3 class="ko">함께한 브랜드</h3>
-    <p class="wall"><b class="bn">Chanel</b><i>·</i><b class="bn">Hermès</b><i>·</i><b class="bn">Louis Vuitton</b><i>·</i><b class="bn">Gucci</b><i>·</i><b class="bn">Tiffany &amp; Co.</b><i>·</i><b class="bn">Yves Saint Laurent</b><i>·</i><b class="bn">Valentino</b><i>·</i><b class="bn">Burberry</b><i>·</i><b class="bn">Tom Ford</b><i>·</i><b class="bn">Alexander McQueen</b><i>·</i><b class="bn">Calvin Klein</b><i>·</i><b class="bn">Nike</b><i>·</i><b class="bn">Adidas</b><i>·</i><b class="bn">Apple</b><i>·</i><b class="bn">COACH</b><i>·</i><b class="bn">Hugo Boss</b><i>·</i><b class="bn">Omega</b><i>·</i><b class="bn">Audemars Piguet</b><i>·</i><b class="bn">Graff</b><i>·</i><b class="bn">Moncler</b><i>·</i><b class="bn">Vogue</b><i>·</i><b class="bn">TIME</b><i>·</i><b class="bn">Rolling Stone</b><i>·</i><span class="more">and more</span></p>
-
-    <p class="psub"><span class="en">Recent projects</span><span class="ko">최근 작업</span></p>
+    <div class="sh"><h2 class="en">Credits</h2><h2 class="ko">작업 이력</h2><span class="mono">2017 – 2026 · 176 projects</span></div>
+    <p class="wall"><b class="bn">Chanel</b> <i>/</i> <b class="bn">Hermès</b> <i>/</i> <b class="bn">Louis Vuitton</b> <i>/</i> <b class="bn">Gucci</b> <i>/</i> <b class="bn">Tiffany &amp; Co.</b> <i>/</i> <b class="bn">Yves Saint Laurent</b> <i>/</i> <b class="bn">Valentino</b> <i>/</i> <b class="bn">Burberry</b> <i>/</i> <b class="bn">Tom Ford</b> <i>/</i> <b class="bn">Alexander McQueen</b> <i>/</i> <b class="bn">Calvin Klein</b> <i>/</i> <b class="bn">Nike</b> <i>/</i> <b class="bn">Adidas</b> <i>/</i> <b class="bn">Apple</b> <i>/</i> <b class="bn">COACH</b> <i>/</i> <b class="bn">Hugo Boss</b> <i>/</i> <b class="bn">Omega</b> <i>/</i> <b class="bn">Audemars Piguet</b> <i>/</i> <b class="bn">Graff</b> <i>/</i> <b class="bn">Moncler</b> <i>/</i> <b class="bn">Vogue</b> <i>/</i> <b class="bn">TIME</b> <i>/</i> <b class="bn">Rolling Stone</b> <i>/</i> <span class="mr">and more</span></p>
     <ul class="proj">
       <li><span>Gucci Campaign</span><em>Pavel Golik</em></li>
       <li><span>Champion Campaign</span><em>Hugo Comte</em></li>
@@ -208,75 +278,68 @@ footer{border-top:1px solid var(--line);padding:34px 0 56px;font-size:13px;color
       <li><span>Chanel Campaign</span><em>Zoe Joubert</em></li>
       <li><span>GRAFF</span><em>Solve Sundsbo</em></li>
     </ul>
-    <div class="btns">
-      <a class="btn s" href="https://luvparklife.github.io/%EC%9E%90%EB%A3%8C/PandA_Project_Reference.html" target="_blank" rel="noopener">
-        <span class="en">Full project reference — 176 projects →</span><span class="ko">전체 작업 이력 176건 보기 →</span></a>
-    </div>
-    <p class="note en">For copyright reasons we do not post images of the finished work. Ask us at a meeting if you need more.</p>
-    <p class="note ko">촬영 결과물 이미지는 저작권 관계로 싣지 않았습니다. 더 필요하시면 미팅 때 안내드립니다.</p>
+    <div class="btns"><a class="btn solid" href="https://luvparklife.github.io/%EC%9E%90%EB%A3%8C/PandA_Project_Reference.html" target="_blank" rel="noopener"><span class="en">Full credit list — 176 projects →</span><span class="ko">전체 작업 이력 176건 →</span></a></div>
+    <p class="small en">For copyright reasons we do not post images of the finished work.</p>
+    <p class="small ko">촬영 결과물 이미지는 저작권 관계로 싣지 않았습니다.</p>
   </div>
 </section>
 
-<!-- ══════════ PROCESS ══════════ -->
+<!-- PROCESS -->
 <section id="process">
   <div class="wrap">
-    <h2><span class="en">Process</span><span class="ko">진행 프로세스</span></h2>
-    <h3 class="en">Eight steps, enquiry to invoice</h3><h3 class="ko">문의부터 정산까지 8단계</h3>
-    <ol class="steps two">
-      <li><b class="en">Enquiry &amp; hold</b><b class="ko">문의 및 가북킹</b><span class="en">Dates, location, scale</span><span class="ko">일정 · 로케이션 · 규모</span></li>
+    <div class="sh"><h2 class="en">Process</h2><h2 class="ko">진행 프로세스</h2><span class="mono en">Enquiry to invoice</span><span class="mono ko">문의부터 정산까지</span></div>
+    <ol class="steps">
+      <li><b class="en">Enquiry &amp; hold</b><b class="ko">문의 · 가북킹</b><span class="en">Dates, location, scale</span><span class="ko">일정 · 로케이션 · 규모</span></li>
       <li><b class="en">Preliminary quote</b><b class="ko">가견적</b><span class="en">Within 1–2 business days</span><span class="ko">영업일 1~2일 이내</span></li>
-      <li><b class="en">Feedback</b><b class="ko">피드백 반영</b><span class="en">List, crew and vehicles</span><span class="ko">장비 · 인원 · 차량 조율</span></li>
+      <li><b class="en">Feedback</b><b class="ko">피드백 반영</b><span class="en">List, crew, vehicles</span><span class="ko">장비 · 인원 · 차량</span></li>
       <li><b class="en">Final quote</b><b class="ko">최종 견적</b><span class="en">Itemised estimate</span><span class="ko">세부 내역 포함</span></li>
       <li><b class="en">Preparation</b><b class="ko">사전 준비</b><span class="en">Gear test, crew, scouting</span><span class="ko">장비 테스트 · 인원 · 헌팅</span></li>
       <li><b class="en">Shoot</b><b class="ko">촬영</b><span class="en">On-set support</span><span class="ko">현장 지원</span></li>
-      <li><b class="en">Wrap &amp; return</b><b class="ko">마무리 및 반납</b><span class="en">Pack and return</span><span class="ko">정리 · 패킹 · 반납</span></li>
+      <li><b class="en">Wrap &amp; return</b><b class="ko">마무리 · 반납</b><span class="en">Pack and return</span><span class="ko">정리 · 패킹 · 반납</span></li>
       <li><b class="en">Settlement</b><b class="ko">정산</b><span class="en">Final estimate + tax invoice</span><span class="ko">최종 견적서 + 세금계산서</span></li>
     </ol>
   </div>
 </section>
 
-<!-- ══════════ QUOTE ══════════  no rates on this page by design -->
+<!-- QUOTE -->
 <section id="quote">
   <div class="wrap">
-    <h2><span class="en">Quote</span><span class="ko">견적 안내</span></h2>
-    <h3 class="en">Send us these with your enquiry</h3><h3 class="ko">문의 시 함께 주세요</h3>
-    <p class="en">Shoot dates (incl. prep days) · Location · Travel or not · Photographer · Crew size · <b>Equipment list</b> · Budget (a rough guide is fine)</p>
-    <p class="ko">촬영 일정(프리 포함 여부) · 로케이션 · 이동 여부 · 포토그래퍼 · 필요 인원 · <b>장비 리스트</b> · 예산(가이드 수준)</p>
-
-    <div class="two" style="margin-top:10px">
+    <div class="sh"><h2 class="en">Quote</h2><h2 class="ko">견적 안내</h2><span class="mono en">Send these with your enquiry</span><span class="mono ko">문의 시 함께 주세요</span></div>
+    <p class="send en">Shoot dates (incl. prep) · Location · Travel or not · Photographer · Crew size · <b>Equipment list</b> · Budget (a rough guide is fine)</p>
+    <p class="send ko">촬영 일정(프리 포함) · 로케이션 · 이동 여부 · 포토그래퍼 · 필요 인원 · <b>장비 리스트</b> · 예산(가이드 수준)</p>
+    <div class="two">
       <div>
-        <p class="psub"><span class="en">What decides the number</span><span class="ko">견적 산정 기준</span></p>
-        <ol class="steps">
+        <p class="mono" style="color:var(--dim);margin-bottom:8px"><span class="en">What decides the number</span><span class="ko">견적 산정 기준</span></p>
+        <ul class="kv">
           <li><b class="en">Crew</b><b class="ko">투입 인원</b><span class="en">Positions and headcount</span><span class="ko">포지션 · 인원 수</span></li>
           <li><b class="en">Shoot days</b><b class="ko">촬영 일수</b><span class="en">Including scouting</span><span class="ko">헌팅 포함</span></li>
-          <li><b class="en">Equipment scope</b><b class="ko">장비 범위</b><span class="en">Items and grade on your list</span><span class="ko">리스트 품목 수 · 등급</span></li>
-          <li><b class="en">Overtime</b><b class="ko">오버타임</b><span class="en">Over 12h call-to-wrap: +10% of rate per hour</span><span class="ko">콜~랩 12시간 초과 시 시간당 단가 10%</span></li>
+          <li><b class="en">Equipment</b><b class="ko">장비 범위</b><span class="en">Items and grade on your list</span><span class="ko">리스트 품목 수 · 등급</span></li>
+          <li><b class="en">Overtime</b><b class="ko">오버타임</b><span class="en">Over 12h call-to-wrap: +10% of rate / hour</span><span class="ko">콜~랩 12시간 초과 시 시간당 단가 10%</span></li>
           <li><b class="en">Vehicles</b><b class="ko">차량</b><span class="en">Type and travel</span><span class="ko">종류 · 이동 여부</span></li>
           <li><b class="en">Location</b><b class="ko">로케이션</b><span class="en">Outside Seoul or overseas</span><span class="ko">서울 외 · 해외 추가</span></li>
-        </ol>
+        </ul>
       </div>
       <div>
-        <p class="psub"><span class="en">Cancellation</span><span class="ko">취소 · 위약금</span></p>
-        <div class="tw"><table>
-          <tr><th class="en">Notice</th><th class="ko">취소 시점</th><th class="en">Fee</th><th class="ko">위약금</th></tr>
-          <tr><td class="en">3+ days before</td><td class="ko">3일 전 이상</td><td class="en">None</td><td class="ko">없음</td></tr>
-          <tr><td class="en">2 days before</td><td class="ko">2일 전</td><td>30%</td></tr>
-          <tr><td class="en">1 day before</td><td class="ko">1일 전</td><td>50%</td></tr>
-          <tr><td class="en">Within 12 hours</td><td class="ko">12시간 이내</td><td>100%</td></tr>
-        </table></div>
-        <p class="note en">Crew is confirmed <b>at least 7 days</b> before the shoot. Later changes are subject to availability.</p>
-        <p class="note ko">인원 확정은 촬영 <b>최소 7일 전</b>입니다. 이후 변경은 가용 인원 내에서만 가능합니다.</p>
+        <p class="mono" style="color:var(--dim);margin-bottom:8px"><span class="en">Cancellation</span><span class="ko">취소 · 위약금</span></p>
+        <table>
+          <tr><td><span class="en">3+ days before</span><span class="ko">3일 전 이상</span></td><td><span class="en">None</span><span class="ko">없음</span></td></tr>
+          <tr><td><span class="en">2 days before</span><span class="ko">2일 전</span></td><td>30%</td></tr>
+          <tr><td><span class="en">1 day before</span><span class="ko">1일 전</span></td><td>50%</td></tr>
+          <tr><td><span class="en">Within 12 hours</span><span class="ko">12시간 이내</span></td><td>100%</td></tr>
+        </table>
+        <p class="small en">Crew is confirmed at least 7 days before the shoot. Later changes are subject to availability.</p>
+        <p class="small ko">인원 확정은 촬영 최소 7일 전입니다. 이후 변경은 가용 인원 내에서만 가능합니다.</p>
       </div>
     </div>
-    <div class="pull en">We split every equipment list into <b>Essential</b> and <b>Recommended</b> — you can cut the recommended items, and we note what you are exposed to if you do.</div>
-    <div class="pull ko">모든 장비 리스트를 <b>필수</b>와 <b>권장</b>으로 나눕니다 — 권장은 빼실 수 있고, 뺄 경우 어떤 상황에서 문제가 되는지 함께 적어 드립니다.</div>
+    <div class="callout en">Every equipment list is split into <b>Essential</b> and <b>Recommended</b> — cut the recommended items if you like; we note what you are exposed to if you do.</div>
+    <div class="callout ko">모든 장비 리스트를 <b>필수</b>와 <b>권장</b>으로 나눕니다 — 권장은 빼실 수 있고, 뺄 경우 어떤 상황에서 문제가 되는지 함께 적어 드립니다.</div>
   </div>
 </section>
 
-<!-- ══════════ FAQ ══════════ -->
+<!-- FAQ -->
 <section id="faq">
   <div class="wrap">
-    <h2>FAQ</h2>
+    <div class="sh"><h2>FAQ</h2></div>
     <details><summary><span class="en">Can we enquire without an equipment list?</span><span class="ko">장비 리스트가 없어도 문의할 수 있나요?</span></summary>
       <p class="en">Yes, but equipment cost can only be calculated once we have a list — setups vary a lot between photographers. <b>Even a draft list is enough</b>; we will sort it into essential and recommended.</p>
       <p class="ko">문의는 가능합니다. 다만 장비대는 리스트를 주셔야 산정됩니다 — 포토그래퍼마다 구성이 크게 다르기 때문입니다. <b>초안 리스트라도 주시면</b> 필수 · 권장으로 나눠 정리해 드립니다.</p></details>
@@ -292,31 +355,26 @@ footer{border-top:1px solid var(--line);padding:34px 0 56px;font-size:13px;color
   </div>
 </section>
 
-<!-- ══════════ CONTACT ══════════ -->
-<section id="contact">
-  <div class="wrap">
-    <h2><span class="en">Contact</span><span class="ko">문의</span></h2>
-    <h3 class="en">Got dates? Send them over.</h3><h3 class="ko">일정이 잡히면 바로 보내 주세요.</h3>
-    <p class="en" style="max-width:640px">Preliminary quote <b>within 1–2 business days.</b></p>
-    <p class="ko" style="max-width:640px">가견적은 <b>영업일 기준 1~2일 이내</b>에 드립니다.</p>
+<!-- CONTACT -->
+<section id="contact" class="dark hero" style="border-top:0">
+  <div class="wrap contact" style="padding-top:84px;padding-bottom:84px">
+    <p class="mono"><span class="en">Contact</span><span class="ko">문의</span></p>
+    <h2 class="en" style="margin-top:18px">Got dates? <em style="font-style:normal;color:var(--amber)">Send them over.</em></h2>
+    <h2 class="ko" style="margin-top:18px">일정이 잡히면 <em style="font-style:normal;color:var(--amber)">바로 보내 주세요.</em></h2>
     <div class="btns">
-      <a class="btn p" href="mailto:parklife992@naver.com?subject=Shoot%20enquiry&amp;body=Shoot%20dates%3A%0ALocation%3A%0APhotographer%3A%0ACrew%20size%3A%0AEquipment%20list%3A%0ABudget%3A%0A"><span class="en">Email us</span><span class="ko">메일 보내기</span></a>
-      <a class="btn s" href="https://wa.me/821038446933">WhatsApp</a>
+      <a class="btn amber" href="mailto:parklife992@naver.com?subject=Shoot%20enquiry&amp;body=Shoot%20dates%3A%0ALocation%3A%0APhotographer%3A%0ACrew%20size%3A%0AEquipment%20list%3A%0ABudget%3A%0A"><span class="en">Email us →</span><span class="ko">메일 보내기 →</span></a>
+      <a class="btn" style="border-color:#fff;color:#fff" href="https://wa.me/821038446933">WhatsApp</a>
     </div>
-    <div class="tw"><table>
-      <tr><td><span class="en">Lead</span><span class="ko">담당</span></td><td>Jun Park <span class="ko">(박성준)</span></td></tr>
-      <tr><td>Email</td><td>parklife992@naver.com</td></tr>
-      <tr><td><span class="en">Phone</span><span class="ko">전화</span></td><td>+82 10-3844-6933 (WhatsApp)</td></tr>
-      <tr><td><span class="en">Hours</span><span class="ko">시간</span></td><td><span class="en">Mon–Fri 10:00–18:00 KST</span><span class="ko">평일 10:00–18:00</span></td></tr>
-    </table></div>
+    <div class="cgrid">
+      <div><span class="mono"><span class="en">Lead</span><span class="ko">담당</span></span>Jun Park<span class="ko"> (박성준)</span></div>
+      <div><span class="mono">Email</span>parklife992@naver.com</div>
+      <div><span class="mono"><span class="en">Phone · WhatsApp</span><span class="ko">전화 · WhatsApp</span></span>+82 10-3844-6933</div>
+      <div><span class="mono"><span class="en">Hours</span><span class="ko">시간</span></span><span class="en">Mon–Fri 10:00–18:00 KST</span><span class="ko">평일 10:00–18:00</span></div>
+    </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">PandA · Seoul · Photo &amp; video technical support<br>
-    <span style="color:#4a4a54" class="en">Quotes are issued per project. Figures in an estimate exclude VAT.</span>
-    <span style="color:#4a4a54" class="ko">견적은 프로젝트별로 드리며 부가세 별도입니다.</span></div>
-</footer>
+<footer><div class="wrap">PandA · Seoul · Photo &amp; video technical support · <span class="en">Quotes per project, VAT excluded</span><span class="ko">견적은 프로젝트별 · 부가세 별도</span></div></footer>
 
 <script>
 function setLang(l){
